@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/../telegram-proxy">
+      <excludeFolder url="file://$MODULE_DIR$/../telegram-proxy/.tmp" />
+      <excludeFolder url="file://$MODULE_DIR$/../telegram-proxy/temp" />
+      <excludeFolder url="file://$MODULE_DIR$/../telegram-proxy/tmp" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
